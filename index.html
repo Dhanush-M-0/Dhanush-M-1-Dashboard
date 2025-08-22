@@ -4,36 +4,11 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>My Life Dashboard</title>
-    <script src="https://cdn.tailwindcss.com"></script>
-    <script>
-        tailwind.config = {
-            darkMode: 'class',
-            theme: {
-                extend: {
-                    colors: {
-                        dark: {
-                            bg: '#0B0E14',        // Very dark background like in the image
-                            widget: '#151A23',     // Slightly lighter for widgets
-                            header: '#0F1319',     // Dark header background
-                            accent: '#3B4B66',     // For borders and subtle elements
-                            text: '#E5E7EB'        // Light text
-                        },
-                        light: {
-                            bg: '#ffffff',
-                            widget: '#ffffff',
-                            header: '#f8fafc',
-                            accent: '#e2e8f0',
-                            text: '#1a202c'
-                        }
-                    }
-                }
-            }
-        }
-    </script>
+    <!-- Removed Tailwind CDN and config -->
     <link rel="stylesheet" href="css/style.css">
 </head>
-<body class="m-0 font-sans min-h-screen transition-colors duration-200 dark:bg-dark-bg light:bg-light-bg dark:text-dark-text light:text-light-text">
-    <header class="dark:bg-dark-header light:bg-light-header p-6 shadow-lg relative transition-colors duration-200">
+<body class="body-bg body-font body-min body-transition body-dark body-light">
+    <header class="header-bg header-padding header-shadow header-relative header-transition header-dark header-light">
         <div class="absolute right-6 top-1/2 -translate-y-1/2">
             <button id="theme-toggle" class="p-2 rounded-lg dark:bg-dark-widget light:bg-light-accent hover:opacity-80 transition-all">
                 <!-- Sun icon -->
@@ -115,14 +90,14 @@
         </section>
 
         <!-- Notes Widget -->
-        <section id="notes-widget" data-widget="notes-widget" class="dark:bg-dark-widget light:bg-light-widget dark:text-dark-text light:text-light-text rounded-xl shadow-lg flex flex-col h-[280px] transition-all hover:scale-[1.02]">
+        <section id="notes-widget" data-widget="notes-widget" class="widget-bg widget-text widget-rounded widget-shadow widget-flex widget-height widget-transition widget-hover">
             <button class="drag-handle" aria-label="Drag widget">☰</button>
             <div class="p-4 border-b dark:border-dark-accent light:border-light-accent">
                 <h2 class="text-xl font-semibold">Quick Notes</h2>
             </div>
             <div class="flex-1 p-4 flex flex-col">
                 <textarea id="notes-area" placeholder="Write your notes here..." 
-                    class="w-full h-full p-3 dark:bg-dark-widget light:bg-light-widget dark:border-dark-accent light:border-light-accent border rounded-lg resize-none focus:outline-none focus:ring-2 focus:ring-blue-500 dark:text-dark-text/80 light:text-light-text/80"></textarea>
+                class="input-notes"></textarea>
             </div>
         </section>
         
